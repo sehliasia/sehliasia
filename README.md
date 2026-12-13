@@ -1,270 +1,264 @@
-<p align="center">
-  <img src="./ai-banner.png" alt="Asia Sehli AI Engineering Lab" width="100%">
+ <p align="center">
+  <img src="./ai-banner.png" alt="Asia Sehli - AI Engineering Portfolio" width="100%">
 </p>
-<!-- ===================== HEADER ===================== -->
 
-<h1 align="center">Hi, I'm Asia Sehli 👋</h1>
+<h1 align="center">Asia Sehli</h1>
 
-<h3 align="center">
-  AI Engineering Student | Generative AI & Machine Learning
-</h3>
+<h3 align="center">AI Engineering Student | Generative AI | Agentic AI | Data Science</h3>
 
 <p align="center">
   <a href="https://github.com/sehliasia">
-    <img src="https://img.shields.io/badge/GitHub-sehliasia-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
   <a href="https://www.linkedin.com/in/asia-sehli">
-    <img src="https://img.shields.io/badge/LinkedIn-Asia_Sehli-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
   <a href="mailto:sehliasia@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FF8C42&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Engineering+Student;Generative+AI+%7C+LLMs+%7C+RAG;Machine+Learning+%7C+Deep+Learning;Building+Intelligent+Solutions+with+Python" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Building+Intelligent+Applications;Generative+AI+%7C+LLMs+%7C+RAG;Agentic+AI+%7C+Multi-Agent+Systems;Machine+Learning+%7C+Data+Science" alt="Typing SVG">
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm **Asia Sehli**, a third-year Artificial Intelligence Engineering student at **ENIAD, Berkane, Morocco**.
+I'm **Asia Sehli**, a third-year Artificial Intelligence Engineering student at **ENIAD Berkane, Morocco**.
 
-I am passionate about building intelligent applications that combine Artificial Intelligence, software engineering and data.
+My main interest is designing and developing intelligent applications by combining Generative AI, Agentic AI, Machine Learning and software engineering.
 
-My interests and experience include:
+I enjoy working on projects that transform AI concepts into practical solutions, particularly:
 
-- 🤖 Generative AI, LLMs and RAG systems
-- 🧠 Machine Learning and Deep Learning
-- 🔍 Intelligent systems and AI Agents
-- 📊 Data Analytics and Business Intelligence
-- 💻 Web and mobile application development
+- **Generative AI:** LLMs, Retrieval-Augmented Generation (RAG), embeddings and semantic search.
+- **Agentic AI:** AI agents, multi-agent architectures, tool calling and workflow orchestration.
+- **Machine Learning:** Predictive modeling, classification, explainability and model evaluation.
+- **Data Engineering & BI:** ETL pipelines, data warehouses, analytics and interactive dashboards.
+- **Software Engineering:** Backend development, APIs and AI-powered applications.
 
-During my AI internship at **Sanad Global Solutions**, I contributed to the development of **Mo3allimAI**, an EdTech solution based on Generative AI, using RAG, hybrid search and vector databases.
+I have worked on educational AI applications, local document assistants and intelligent systems involving hybrid retrieval and LLM integration.
 
-I enjoy exploring real-world challenges and transforming ideas into practical technical solutions.
-
-🎯 **Currently seeking a Final-Year Project (PFE) internship in Artificial Intelligence, Data or Software Development.**
-
----
-
-## 🧠 AI & Technical Interests
-
-<p align="center">
-  
-</p>
-
-| Domain | Focus |
-|---|---|
-| Generative AI | LLMs, RAG, Prompt Engineering |
-| AI Agents | LangChain, LangGraph, Multi-Agent Systems |
-| Machine Learning | Classification, Prediction, Scikit-learn |
-| Deep Learning | CNN, MLP |
-| NLP | Language processing and document-based AI |
-| Data | ETL, Business Intelligence, Power BI |
-| Software Engineering | APIs, Backend, Web & Mobile Development |
-
----
-
-## 🛠️ Tech Stack
-
-### 🐍 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,php,c,cpp,mysql" alt="Programming languages"/>
-</p>
-
-### 🤖 Artificial Intelligence & Data
-
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn" alt="AI technologies"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat"/>
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black"/>
-</p>
-
-### ⚙️ Backend & Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,django,react,flutter,electron,html,css,tailwind" alt="Development stack"/>
-</p>
-
-### 🗄️ Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb" alt="Databases"/>
-  <img src="https://img.shields.io/badge/Qdrant-FF4F64?style=flat"/>
-  <img src="https://img.shields.io/badge/ChromaDB-Vector_DB-6B46C1?style=flat"/>
-</p>
-
-### 🚀 DevOps, MLOps & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,gitlab" alt="DevOps tools"/>
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CI%2FCD-181717?style=flat"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black"/>
-</p>
+🎯 **Currently preparing for a Final-Year Project (PFE) internship starting February 2027.**
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🤖 Mo3allimAI — Generative AI EdTech Solution
+A selection of academic and practical projects focused on Artificial Intelligence, intelligent applications and Data Engineering.
 
-> An AI-powered educational solution designed to support Arabic language teaching for Moroccans living abroad.
+### 🤖 01. Mo3allimAI — Generative AI for Education
 
-**Key contributions:**
-- Generative AI integration for educational assistance.
-- RAG architecture combining hybrid search and vector databases.
-- Backend and AI integration using FastAPI.
+**AI-powered educational assistant for Arabic language teachers.**
 
-**Tech Stack:**
+Developed in the context of an AI internship at Sanad Global Solutions.
 
-`Python` `FastAPI` `React` `PostgreSQL` `Qdrant` `LLMs` `RAG`
+**Key Features**
+- Document processing and structured educational content extraction.
+- Hybrid RAG combining semantic and lexical retrieval.
+- Educational content generation adapted to curriculum and learner level.
+- Integration of LLMs for generating exercises, activities and learning materials.
 
----
+**Technologies**
 
-### 🎓 NourIA — Local & Offline AI Tutor
+`Python` `FastAPI` `Docling` `Qdrant` `Qwen3-Embedding` `BM25` `Gemini` `PostgreSQL`
 
-> An intelligent tutoring system designed to support Moroccan students through document-based assistance and educational interactions.
-
-**Features & Focus:**
-- Document-based question answering using RAG.
-- Intelligent tutoring and AI Agents.
-- Exploration of local and offline LLM execution.
-
-**Tech Stack:**
-
-`Python` `LangChain` `LangGraph` `llama.cpp` `FastAPI` `ChromaDB` `Electron.js`
+[**View Repository →**](https://github.com/sehliasia/YOUR-MO3ALLIMAI-REPOSITORY)
 
 ---
 
-### 📊 E-commerce Performance Analysis
+### 🎓 02. NourIA — Local & Offline AI Tutor
 
-> A Business Intelligence project for transforming commercial data into meaningful insights.
+**An intelligent educational assistant that transforms learning documents into interactive educational resources.**
 
-**Key features:**
-- ETL pipeline for data preparation.
-- Data analysis and business performance tracking.
-- Interactive KPI dashboards.
+**Key Features**
+- Document-based question answering using hybrid RAG.
+- Generation of summaries, revision sheets, quizzes and mock exams.
+- Local and offline LLM inference.
+- Windows desktop application.
 
-**Tech Stack:**
+**Technologies**
 
-`Talend` `Power BI` `ETL` `OLAP`
+`Python` `FastAPI` `React` `Electron` `Gemma 4 E2B` `llama.cpp` `Qdrant`
 
----
-
-### 🎯 Academic Success Prediction
-
-> A Machine Learning project focused on predicting students' academic success or dropout risk.
-
-**Key focus:**
-- Academic data analysis.
-- Predictive Machine Learning.
-- Model development using Scikit-learn.
-
-**Tech Stack:**
-
-`Python` `Pandas` `Scikit-learn`
+[**View Repository →**](https://github.com/sehliasia/YOUR-NOURIA-REPOSITORY)
 
 ---
 
-### 🧾 ExpensePro — Mobile Expense Management
+### 🧠 03. Multi-Agent AI System — LangGraph & MCP
 
-> A mobile application for managing employee expense reports.
+**Academic project exploring collaborative AI agents and orchestrated workflows.**
 
-**Features:**
-- Expense management.
-- Receipt information extraction using OCR.
-- Local data storage.
+**Key Features**
+- Multi-agent architecture using LangGraph.
+- Shared state and agent communication.
+- Tool integration through MCP.
+- Human-in-the-loop interactions.
+- Backend API and interactive interface.
 
-**Tech Stack:**
+**Technologies**
 
-`Flutter` `SQLite` `OCR`
+`Python` `LangGraph` `MCP` `FastAPI` `Streamlit`
 
----
-
-### 🦷 Dental Clinic Management System
-
-> A web application for managing dental clinic activities.
-
-**Features:**
-- Patient management.
-- Appointment management.
-- Medical record management.
-
-**Tech Stack:**
-
-`Django` `SQLite` `HTML` `CSS` `JavaScript`
+[**View Repository →**](https://github.com/sehliasia/YOUR-MULTIAGENT-REPOSITORY)
 
 ---
 
-## 📈 GitHub Activity
+### 📊 04. EduRisk AI — Student Dropout Prediction
+
+**Machine Learning solution for analyzing student data and predicting academic dropout risk.**
+
+**Key Features**
+- Exploratory data analysis and preprocessing.
+- Predictive model development and comparison.
+- Model explainability using SHAP.
+- Experiment tracking with MLflow.
+
+**Technologies**
+
+`Python` `Pandas` `NumPy` `Scikit-learn` `XGBoost` `SHAP` `MLflow`
+
+[**View Repository →**](https://github.com/sehliasia/YOUR-EDURISK-REPOSITORY)
+
+---
+
+### 📈 05. Sales Intelligence — Business Intelligence
+
+**Data Engineering and BI solution for transforming raw commercial data into actionable business insights.**
+
+**Key Features**
+- ETL pipeline development.
+- Data warehouse implementation.
+- Data transformation and KPI calculation.
+- Interactive Power BI dashboards.
+
+**Technologies**
+
+`Talend` `MySQL` `SQL` `Power BI` `DAX` `ETL`
+
+[**View Repository →**](https://github.com/sehliasia/YOUR-SALES-REPOSITORY)
+
+---
+
+## 🛠️ Technical Skills
+
+### Artificial Intelligence & Generative AI
+
+<p>
+  <img src="https://img.shields.io/badge/LLMs-2563EB?style=flat-square">
+  <img src="https://img.shields.io/badge/RAG-2563EB?style=flat-square">
+  <img src="https://img.shields.io/badge/Hybrid_Search-2563EB?style=flat-square">
+  <img src="https://img.shields.io/badge/Embeddings-2563EB?style=flat-square">
+  <img src="https://img.shields.io/badge/Prompt_Engineering-2563EB?style=flat-square">
+  <img src="https://img.shields.io/badge/Qdrant-DC4965?style=flat-square">
+  <img src="https://img.shields.io/badge/BM25-DC4965?style=flat-square">
+</p>
+
+### Agentic AI
+
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square">
+  <img src="https://img.shields.io/badge/MCP-1C3C3C?style=flat-square">
+  <img src="https://img.shields.io/badge/Tool_Calling-1C3C3C?style=flat-square">
+  <img src="https://img.shields.io/badge/Multi--Agent_Systems-1C3C3C?style=flat-square">
+</p>
+
+### Machine Learning & Data Science
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch">
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy">
+  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square">
+  <img src="https://img.shields.io/badge/SHAP-6A5ACD?style=flat-square">
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow">
+</p>
+
+### Backend & Application Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,django,react,electron,flutter,html,css,tailwind">
+</p>
+
+### Databases & Data Engineering
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite">
+  <img src="https://img.shields.io/badge/Qdrant-DC4965?style=flat-square">
+  <img src="https://img.shields.io/badge/ChromaDB-6B46C1?style=flat-square">
+  <img src="https://img.shields.io/badge/Talend-FF6D00?style=flat-square">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black">
+</p>
+
+### Tools & DevOps
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,gitlab">
+</p>
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sehliasia&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Asia's GitHub stats"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sehliasia&show_icons=true&theme=default&hide_border=true&title_color=2563EB&icon_color=2563EB">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sehliasia&layout=compact&theme=default&hide_border=true&title_color=2563EB">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sehliasia&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sehliasia&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=sehliasia&theme=default&hide_border=true">
 </p>
 
 ---
 
 ## 🌱 Currently Exploring
 
-- 🔬 Machine Learning and Deep Learning experimentation.
-- 🤖 LLMs, RAG architectures and AI Agents.
-- ⚙️ AI application integration with FastAPI.
-- 🐳 Docker and MLOps practices.
-- 📊 Data Analytics and Business Intelligence.
-- 💡 Innovative AI solutions for real-world problems.
+- Advanced RAG architectures and retrieval evaluation.
+- Agentic AI and multi-agent orchestration.
+- LLM integration and local inference.
+- Machine Learning model evaluation and explainability.
+- AI application deployment and Docker.
 
 ---
 
-## 🎯 Career Goals
+## 🎯 Career Objective
 
-I'm looking for opportunities to:
+I am looking for a **PFE internship starting February 2027**, where I can contribute to innovative projects in:
 
-- Contribute to innovative Artificial Intelligence projects.
-- Strengthen my Machine Learning and Deep Learning expertise.
-- Develop and integrate AI models into practical applications.
-- Collaborate with engineering and research teams.
-- Learn from real-world AI challenges.
+- Generative AI & Large Language Models.
+- Agentic AI & Intelligent Automation.
+- Machine Learning & Data Science.
+- AI-powered Software Engineering.
 
-**Open to PFE internship opportunities in AI, Data Science and Software Development.**
+I am motivated by challenging technical projects, continuous learning and collaborative engineering environments.
 
 ---
 
 ## 🌍 Languages
 
-- 🇲🇦 Arabic
-- 🇫🇷 French
-- 🇬🇧 English
+- Arabic
+- French
+- English
 
 ---
 
-## 📫 Let's Connect
+## 📬 Let's Connect
 
 <p align="center">
   <a href="mailto:sehliasia@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
   <a href="https://www.linkedin.com/in/asia-sehli">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
   <a href="https://github.com/sehliasia">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white">
   </a>
 </p>
 
 <p align="center">
-  <i>"Building intelligent solutions, one project at a time."</i> 🚀
+  <i>Building intelligent solutions through AI and engineering.</i>
 </p>
